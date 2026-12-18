@@ -82,23 +82,22 @@ CCTV13,http://wfenf.x3322.net:7788/608807423
 CCTV11,https://live.catvod.com/catvod_com.php?id=cctv11&token=62922a408b618773b9e39e5b19695df1ae73363e75c6e7f60123b7a51917e742%3A1757904658
 CCTV13,https://live.catvod.com/catvod_com.php?id=cctv13&token=977155f38082859f2fa82296fe116a64840119cc50287ea970412e25c7ae75ff%3A1757904658
 
-CCTV5,https://live.ottiptv.cc/mcp/cctv5.m3u8?userid=834690701&sign=f588b92a03b3704a5b3e96e2cdabd5a45426d02ca7c4003d64a63c408451a93616961936a13fc4d75e130972a105aa3439e5f7616eba447f263333857165a20a2de19789df005869a2a7abca&auth_token=4b0e673c1d1040ab1bff6690d39cd304
-CCTV5+,https://live.ottiptv.cc/mcp/cctv5p.m3u8?userid=834690701&sign=0975619ed079895a5e33621403480fbe50edb61279060b4952b5ebccfbb4a8618f7ebc945ee959d1d0b2da58622a318b00f1e8852cb54b15e03843c8bb317f128a94c060de55e24961cb3b2d90&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV5,https://free.ottiptv.cc/mg/631780421.m3u8?userid=834690701&sign=3ee85fb30cf17feffed9e49c016aa85099d23c4effe44904ed96bf89297f2795bf805b5691504d6513c99f554e0a5ba617d4e77d93f06ccae83a5293848c1de7101a58ed30f4ec6c7ce7d2df62eba726&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV5+,https://free.ottiptv.cc/mg/641886683.m3u8?userid=834690701&sign=5be6fbeab464a21ae6e54bff0eb3a3c814a6f2ef80e3d5e60b5b2c9c576a0c30871db35c6a6039fdb4acbe195ffe80d8873f88ea8ff35fbd9f8da88058e8a675ad86dab542ffdf405d4e48cef8eca376&auth_token=4b0e673c1d1040ab1bff6690d39cd304
 
-CCTV6,https://live.ottiptv.cc/mcp/cctv6.m3u8?userid=834690701&sign=303b03ff7a1939d1b49113ace34799353c1d56c53bedc0177cd648e270f5cca4d6a683cd286bbae3518fd0c16932967097a3183a0ee44a52188532b1241a5409244229cea32317e59a9c89f7&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV6,https://free.ottiptv.cc/mg/641886773.m3u8?userid=834690701&sign=866483a20937914526734fbc2353e7647eb4f3076f184ec01e4a72801005745d1005f9194f6df6f4137dbe130a65a2b118fc1514cbd845312fae0748a06ed0fa71803d9abc2becb5a30fca80e4435b74&auth_token=4b0e673c1d1040ab1bff6690d39cd304
 
+CCTV11,https://free.ottiptv.cc/mg/624878405.m3u8?userid=834690701&sign=be731e9f404a1f8bf47a47312e59ee679d89a3bae002a54ed5369b1466c895bdd7a96c168b18755a5e5b433b9252eb38884d40e2fa7aa37a485e30052b04cf1345c61b10f96485f0224136e19ba9438d&auth_token=4b0e673c1d1040ab1bff6690d39cd304
 
-CCTV13,https://live.ottiptv.cc/mcp/cctv13.m3u8?userid=834690701&sign=6708832febec39cce136568d1345d1b2dfb42c881c65fcf9292e52170a9d215f84a4562f1e0299add92607215ca54d56cb6db5edb275e6881f9fd927213a06ff5279fc38eda73c7ed18f42043d&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV13,https://free.ottiptv.cc/mg/673168185.m3u8?userid=834690701&sign=6e4736d5e3232a95076581308ab43a5ed81c2399e51dde25028d15a3c2404af76d092d17ebe84084c1cfc3bebaed88d3361e4ab69e66125cf8cfc475351de6add02c0b4f9fc0e9f998f557e00d825b88&auth_token=4b0e673c1d1040ab1bff6690d39cd304
 
-//mcp
-CCTV5,https://live.ottiptv.cc/mcp/cctv5.m3u8?userid=834690701&sign=b67bc3c392f4dbe4ab1e0f65038d2a5700066a15aab9b5da932ba71fdf4cc23cd15fca9dde038b388fa274004ab823fd5da5e20c973eedad14a91189f2251bb9cdeb66b6a6d8c518893a14a4&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+//20261218
 
-CCTV6,https://live.ottiptv.cc/mcp/cctv6.m3u8?userid=834690701&sign=450acde316cf453e1a85c1d7b10016d08bf843590cc0bd6a18aab0f533e8f0d46b15add0223b0bc44e8dc243aaa31926cb85e970651db3459d8fc996d2c4e470d3aeb2707ffab048d516808e&auth_token=4b0e673c1d1040ab1bff6690d39cd304
-
-CCTV11,https://live.ottiptv.cc/mcp/cctv11.m3u8?userid=834690701&sign=0ef29e82cf0988fd5ffbaa654e813a340416baa10191cd5cf1a12709ae808c602382447b221e0f7d3219bde72bbdbeb1d93cb3183ffec0048afe339ccc6dd4011f4436aada932f2da70ca653b1&auth_token=4b0e673c1d1040ab1bff6690d39cd304
-
-CCTV13,https://live.ottiptv.cc/mcp/cctv13.m3u8?userid=834690701&sign=7d9c48e15894bb9c9a77857bf42e6482475531e57873b5add9db90d2aecb9c8776bfb6dc693ab7a2e1aff89d795dafb35db853c08891f94779046cd3f4a752fafb824e109bfc80e2d7ce2cdbd8&auth_token=4b0e673c1d1040ab1bff6690d39cd304
-
+CCTV5,https://free.ottiptv.cc/mcp/cctv5.m3u8?userid=834690701&sign=73770be126c16a807ddd80c90a7b9f01dada0e63fb7c0ec8b57227415fe63c89f9a4de47eff8e783ddca3d492d8fc33653455c77dc2ebbefa8b723c576f7b37207246e726fdc21a6e8e4695d&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV5+,https://free.ottiptv.cc/mcp/cctv5p.m3u8?userid=834690701&sign=9ea74447f405b4c79f4049cd679a453702b7bcc1308fb7e588a0866c0f6f7c50e833bca087a957318096c148e8188c7ba1aca112bec7b7ba1b84d5ce4ef26acdde866326ced08e2d73320d690b&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV6,https://free.ottiptv.cc/mcp/cctv6.m3u8?userid=834690701&sign=4294611d445ec2398ea63c49d574e19b6ae5175bd9f200aeafca8a852db887f36929b1cc1abfab9281c02f9810c0f0ee01b156d44a91394293ad65e1233d1e52bf6bf1247d5e1bda57087501&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV11,https://free.ottiptv.cc/mcp/cctv11.m3u8?userid=834690701&sign=6348dc5401535a7a38eba7fbde8f994e8f935f7de1859dfe6620027f5dcda5c0178eee65483748857449550d2ed90288909ce56b871c9e3f6df455a12db00883c591ee640d67648e0083c20a03&auth_token=4b0e673c1d1040ab1bff6690d39cd304
+CCTV13,https://free.ottiptv.cc/mcp/cctv13.m3u8?userid=834690701&sign=94926d3d21ed10532d50d025c631a4f2e71dead8348c95550d630781f44940ffe9758acb899f4eaa598e5221da2acbddd80937b89345cfd890a96582273cb599b6df48982be89909dbd89a6c61&auth_token=4b0e673c1d1040ab1bff6690d39cd304
 //20261004
 CCTV1,rtsp://10.11.43.21/PLTV/88888912/224/3221226446/10000100000000060000000000870185_0.smil
 CCTV2,rtsp://10.11.43.21/PLTV/88888912/224/3221226445/10000100000000060000000000870187_0.smil
@@ -335,8 +334,7 @@ CCTV13,http://ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226571/index.m3u8$
 CCTV13,http://1.30.80.199:4022/rtp/239.125.1.53:4120
 CCTV13,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
 
-怀旧剧场,https://live.ottiptv.cc/mcp/hjjc.m3u8?userid=834690701&sign=66ecbcd79dc01c95993f5706d24dd2b8142b46db4580cbe6a045ab7a30b7bc94317f8e444d82357ab7e943bc206540dc34eb996f5267df88c0637f7967c1584c69e78853f0ac2f383664a1&auth_token=4b0e673c1d1040ab1bff6690d39cd304
-
+怀旧剧场,https://free.ottiptv.cc/mcp/hjjc.m3u8?userid=834690701&sign=59e15c307dbe0d6390eccdb4efbf453894fc6c7e18907912f6e0c02b613d735c69a39a2ab3ba466afc61c29f59abb5abdf7c2118bdae5d13eca543ec6b09eaf067d9869e99e01788aae696&auth_token=4b0e673c1d1040ab1bff6690d39cd304
 怀旧剧场,http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 怀旧剧场,http://dassby.qqff.top:99/live/怀旧剧场/index.m3u8
 怀旧剧场,http://www.lizhinas.top:1009/rtp/239.252.219.90:5140
@@ -764,6 +762,9 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 
 经典剧集,#genre#
 
+我爱我家,https://lunbo.ottiptv.cc/yy/1382735557
+我爱我家,https://lunbo.ottiptv.cc/yy/1382851580
+我爱我家,https://lunbo.ottiptv.cc/yy/1356212303
 我爱我家,https://live.ottiptv.cc/yy/1382735557
 我爱我家,https://live.ottiptv.cc/yy/1382851580
 我爱我家,https://live.ottiptv.cc/yy/1356212303
@@ -782,61 +783,63 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 我爱我家,http://120.77.28.4:8648/yy.php?id=1382735557
 我爱我家,http://159.75.85.63:35455/yy/1382735557
 我爱我家,http://124.248.69.76:35455/yy/1382735557
-天道-9.2高分好剧,https://live.ottiptv.cc/yy/1382735574
-经典鬼片3000部,https://live.ottiptv.cc/yy/29460894
-夏洛特烦恼-国内电影-喜剧,https://live.ottiptv.cc/yy/1354936201
-读心神探,https://live.ottiptv.cc/yy/1382736875
-读心神探,https://live.ottiptv.cc/yy/1382851589
-鹿鼎记,https://live.ottiptv.cc/yy/1460463356
-鹿鼎记-周星驰版,https://live.ottiptv.cc/yy/1354658049
-古惑仔,https://live.ottiptv.cc/yy/1458015189
-武林外传,https://live.ottiptv.cc/yy/1355652820
-侏罗纪世界-国外科幻大片合集,https://live.ottiptv.cc/yy/1354930816
+天道-9.2高分好剧,https://lunbo.ottiptv.cc/yy/1382735574
+经典鬼片3000部,https://lunbo.ottiptv.cc/yy/29460894
+夏洛特烦恼-国内电影-喜剧,https://lunbo.ottiptv.cc/yy/1354936201
+读心神探,https://lunbo.ottiptv.cc/yy/1382736875
+读心神探,https://lunbo.ottiptv.cc/yy/1382851589
+鹿鼎记,https://lunbo.ottiptv.cc/yy/1460463356
+鹿鼎记-周星驰版,https://lunbo.ottiptv.cc/yy/1354658049
+古惑仔,https://lunbo.ottiptv.cc/yy/1458015189
+武林外传,https://lunbo.ottiptv.cc/yy/1355652820
+武林外传,https://lunbo.ottiptv.cc/yy/1355344777
+侏罗纪世界-国外科幻大片合集,https://lunbo.ottiptv.cc/yy/1354930816
 鹿鼎记,http://luobo.bkpcp.top/yy/28265277
-鹿鼎记,https://live.ottiptv.cc/yy/28265277
-破案港剧,https://live.ottiptv.cc/yy/1350670730
-港剧职场日记,https://live.ottiptv.cc/huya/23903164
-东北一家人,https://live.ottiptv.cc/douyu/7642724
+鹿鼎记,https://lunbo.ottiptv.cc/yy/28265277
+破案港剧,https://lunbo.ottiptv.cc/yy/1350670730
+港剧职场日记,https://lunbo.ottiptv.cc/huya/23903164
+东北一家人,https://lunbo.ottiptv.cc/douyu/7642724
 东北一家人,https://www.goodiptv.club/douyu/7642724
-寻秦记-穿越剧经典,https://live.ottiptv.cc/yy/1382749900
-寻秦记-穿越剧经典,https://live.ottiptv.cc/yy/1382851591
-寻秦记-穿越剧经典,https://live.ottiptv.cc/yy/1354658048
-法证先锋,https://live.ottiptv.cc/yy/1354930939
-法证先锋,https://live.ottiptv.cc/yy/1382851599
-北京爱情故事,https://live.ottiptv.cc/yy/1382744423
-刑事侦缉档案I,https://live.ottiptv.cc/yy/1382851585
-周星星系列,https://live.ottiptv.cc/yy/1354888671
+寻秦记-穿越剧经典,https://lunbo.ottiptv.cc/yy/1382749900
+寻秦记-穿越剧经典,https://lunbo.ottiptv.cc/yy/1382851591
+寻秦记-穿越剧经典,https://lunbo.ottiptv.cc/yy/1354658048
+法证先锋,https://lunbo.ottiptv.cc/yy/1354930939
+法证先锋,https://lunbo.ottiptv.cc/yy/1382851599
+北京爱情故事,https://lunbo.ottiptv.cc/yy/1382744423
+刑事侦缉档案I,https://lunbo.ottiptv.cc/yy/1382851585
+周星星系列,https://lunbo.ottiptv.cc/yy/1354888671
+好先生,https://lunbo.ottiptv.cc/yy/79382500
 
 武林外传,http://live.iill.top/yy.php?id=21092633
-武林外传,https://live.ottiptv.cc/yy/1355652820
-83射雕英雄传,https://live.ottiptv.cc/yy/1354210357
+武林外传,https://lunbo.ottiptv.cc/yy/1355652820
+83射雕英雄传,https://lunbo.ottiptv.cc/yy/1354210357
 天龙八部,http://jiaojirentv.top/2020/yy.php?id=1382736855
-寻秦记,https://live.ottiptv.cc/yy/1382851591
-三国演义【1994】,https://live.ottiptv.cc/yy/1354930932
-天龙八部,https://live.ottiptv.cc/yy/1351814644
-狂飙,https://live.ottiptv.cc/yy/1382754187
-好先生,https://live.ottiptv.cc/yy/79382500
-神雕侠侣,https://live.ottiptv.cc/yy/1351762426
+寻秦记,https://lunbo.ottiptv.cc/yy/1382851591
+三国演义【1994】,https://lunbo.ottiptv.cc/yy/1354930932
+天龙八部,https://lunbo.ottiptv.cc/yy/1351814644
+狂飙,https://lunbo.ottiptv.cc/yy/1382754187
+周星驰喜剧武侠恐怖好看,https://lunbo.ottiptv.cc/yy/29945997
+神雕侠侣,https://lunbo.ottiptv.cc/yy/1351762426
 老三国,http://jiaojirentv.top/2020/yy.php?id=1354930932
 老三国,http://jiaojirentv.top/2020/yy.php?id=1354936241
 神雕侠侣,http://jiaojirentv.top/2020/yy.php?id=1382704651
 剧集_新三国,http://jiaojirentv.top/2020/yy.php?id=23512910
 来自星星的你,http://luobo.bkpcp.top/yy/1354930976
-来自星星的你,https://live.ottiptv.cc/yy/1354930976
+来自星星的你,https://lunbo.ottiptv.cc/yy/1354930976
 来自星星的你,https://www.goodiptv.club/yy/1354930976
 来自星星的你,https://live.metshop.top/yy/1354930976
-来自星星的你,https://live.ottiptv.cc/yy/1354930976
-83射雕英雄传,https://live.ottiptv.cc/yy/1354210357
+来自星星的你,https://lunbo.ottiptv.cc/yy/1354930976
+83射雕英雄传,https://lunbo.ottiptv.cc/yy/1354210357
 95神雕侠侣粤,http://wab201.win:35455/yy/1354926637
-95神雕侠侣,https://live.ottiptv.cc/yy/1354926637
-95神雕侠侣,https://live.ottiptv.cc/yy/1351762426
+95神雕侠侣,https://lunbo.ottiptv.cc/yy/1354926637
+95神雕侠侣,https://lunbo.ottiptv.cc/yy/1351762426
 96笑傲江湖版,http://wab201.win:35455/yy/1354930909
 我的体育老师,http://luobo.bkpcp.top/yy/1382745169
 火凤凰,http://jiaojirentv.top/2020/yy.php?id=1463088777
 欢乐颂电视剧,https://www.goodiptv.club/douyu/3756989
 
 武林外传轮播,http://wab201.win:35455/yy/1355652820
-征服孙红雷,https://live.ottiptv.cc/douyu/2726977
+征服孙红雷,https://lunbo.ottiptv.cc/douyu/2726977
 人在囧途,https://vip.ffzy-play.com/20221018/1953_2d6ba500/index.m3u8
 人在囧途之泰囧,https://vip.ffzy-play.com/20221018/1951_47e1adc8/index.m3u8
 人在囧途之港囧,https://vip.ffzy-play7.com/20230112/11082_fde1a94d/index.m3u8
@@ -844,14 +847,14 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 封神榜86版,http://live.iill.top/yy.php?id=1353426319
 红楼梦87版,http://live.iill.top/yy.php?id=1382745084
 三国演义94版,http://live.iill.top/yy.php?id=1354930932
-百家讲坛――之明太祖朱元璋,https://mursor.ottiptv.cc/yy/1354936149
+百家讲坛――之明太祖朱元璋,https://lunbo.ottiptv.cc/yy/1354936149
 新水浒传11版,http://120.77.28.4:8648/huya.php?id=11342384
 新水浒传11版,http://diyp.zxxoo.work/huya/11342384
 新水浒传11版,http://cfss.cc/cdn/hy/11342384.flv
 新水浒传11版,http://159.75.85.63:35455/huya/11342384?cdn=hwcdn
-刑事侦缉档案I,https://live.ottiptv.cc/yy/1382851585
-法证先锋,https://live.ottiptv.cc/yy/1354930939
-憨豆先生-经典喜剧,https://live.ottiptv.cc/yy/1354936239
+刑事侦缉档案I,https://lunbo.ottiptv.cc/yy/1382851585
+法证先锋,https://lunbo.ottiptv.cc/yy/1354930939
+憨豆先生-经典喜剧,https://lunbo.ottiptv.cc/yy/1354936239
 疯狂的外星人,https://vip.ffzy-online2.com/20230607/38938_95adfc88/index.m3u8
 疯狂的赛车,https://vip.ffzy-play2.com/20221021/169_37d917eb/index.m3u8
 疯狂的石头,https://vip.ffzy-play2.com/20221021/170_91678c84/index.m3u8
@@ -863,27 +866,27 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 笑傲江湖吕颂贤版,http://159.75.85.63:35455/huya/23865142?cdn=hwcdn
 倚天屠龙记吴启华版,http://159.75.85.63:35455/huya/23734246?cdn=txcdn
 倚天屠龙记吴启华版,http://159.75.85.63:35455/huya/23734246?cdn=hwcdn
-爱情呼叫等待：相亲奇缘,https://live.ottiptv.cc/yy/1382851137
-【盗暮笔记】24h,https://live.ottiptv.cc/yy/1382702247
-我的体育老师,https://live.ottiptv.cc/yy/1382745169
-易中天品三国,https://live.ottiptv.cc/yy/1354931498
-易中天品三国,https://live.ottiptv.cc/yy/1461244449
-编辑部的故事,https://live.ottiptv.cc/yy/1354936120
+爱情呼叫等待：相亲奇缘,https://lunbo.ottiptv.cc/yy/1382851137
+【盗暮笔记】24h,https://lunbo.ottiptv.cc/yy/1382702247
+我的体育老师,https://lunbo.ottiptv.cc/yy/1382745169
+易中天品三国,https://lunbo.ottiptv.cc/yy/1354931498
+易中天品三国,https://lunbo.ottiptv.cc/yy/1461244449
+编辑部的故事,https://lunbo.ottiptv.cc/yy/1354936120
 倚天屠龙记苏有朋版,http://live.iill.top/yy.php?id=1449856066
-北京爱情故事,https://live.ottiptv.cc/yy/1382744423
-法证先锋Ⅳ,https://live.ottiptv.cc/yy/1354932426
-法证先锋2,https://live.ottiptv.cc/yy/1382736870
+北京爱情故事,https://lunbo.ottiptv.cc/yy/1382744423
+法证先锋Ⅳ,https://lunbo.ottiptv.cc/yy/1354932426
+法证先锋2,https://lunbo.ottiptv.cc/yy/1382736870
 神雕侠侣,http://live.iill.top/yy.php?id=1351762426
-读心神探,https://live.ottiptv.cc/yy/1382736875
+读心神探,https://lunbo.ottiptv.cc/yy/1382736875
 笑傲江湖,http://live.iill.top/yy.php?id=1354930909
 有话好好说,https://vip.ffzy-play7.com/20221112/3406_98dc6f14/index.m3u8
 命运呼叫转移,https://vip.ffzy-play6.com/20221030/2878_fd228534/index.m3u8
 编辑部的故事,http://182.40.120.191/test-txdwk.flv.huya.com/src/1099531752782-1099531752782-86436242601803776-2199063629020-10057-A-0-1.m3u8
-编辑部的故事轮播,https://live.ottiptv.cc/yy/1354936120
+编辑部的故事轮播,https://lunbo.ottiptv.cc/yy/1354936120
 笑傲江湖2,http://live.iill.top/yy.php?id=1354282410
-周星星系列,https://live.ottiptv.cc/yy/1354888671
-寻秦记,https://live.ottiptv.cc/yy/1382749900
-百家讲坛――之明太祖朱元璋,https://live.ottiptv.cc/yy/135493614
+周星星系列,https://lunbo.ottiptv.cc/yy/1354888671
+寻秦记,https://lunbo.ottiptv.cc/yy/1382749900
+百家讲坛――之明太祖朱元璋,https://lunbo.ottiptv.cc/yy/135493614
 隋唐英雄传,http://live.iill.top/yy.php?id=1352475619
 老三国,http://159.75.85.63:35455/huya/11602081?cdn=hwcdn
 新三国,http://159.75.85.63:35455/huya/11352944?cdn=txcdn
@@ -948,7 +951,7 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 读心神探,http://live.iill.top/yy.php?id=1382736875
 读心神探2节点,http://live.iill.top/yy.php?id=1382851589
 法证先锋Ⅳ,http://cfss.cc/cdn/hy/23829543.flv
-血色浪漫,https://yylunbo.ottiptv.cc/yy/1354926676
+血色浪漫,https://lunbo.ottiptv.cc/yy/1354926676
 
 康熙王朝,http://159.75.85.63:35455/huya/11352940?cdn=hwcdn
 
@@ -960,8 +963,8 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 延禧攻略,http://159.75.85.63:35455/huya/26355864?cdn=hwcdn
 宫心计,http://live.iill.top/yy.php?id=1354932429
 寻秦记,http://live.iill.top/yy.php?id=1382749900
-寻秦记,https://live.ottiptv.cc/yy/1382749900
-寻秦记,https://live.ottiptv.cc/yy/1354658048
+寻秦记,https://lunbo.ottiptv.cc/yy/1382749900
+寻秦记,https://lunbo.ottiptv.cc/yy/1354658048
 扫黄先锋,https://live.metshop.top/huya/29465855
 黑冰,http://live.iill.top/yy.php?id=1354932427
 天道,http://live.iill.top/yy.php?id=1382735574
@@ -991,7 +994,7 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 读心神探,http://live.iill.top/yy.php?id=1382736875
 读心神探2节点,http://live.iill.top/yy.php?id=1382851589
 心理追凶,http://live.iill.top/yy.php?id=1354936207
-我的体育老师,https://yylunbo.ottiptv.cc/yy/1382745169
+我的体育老师,https://lunbo.ottiptv.cc/yy/1382745169
 机动部队,http://live.iill.top/yy.php?id=1354932371
 刑事侦缉档案,http://m.wuzhij.com/huya.php?id=23734169&cdn=txcdn
 刑事侦缉档案,http://159.75.85.63:35455/huya/23734169?cdn=txcdn
@@ -1018,7 +1021,7 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 新水浒传11版,https://live.metshop.top/huya/11342384?cdn=txcdn
 笑傲江湖吕颂贤版,https://live.metshop.top/huya/23865142?cdn=txcdn
 倚天屠龙记吴启华版,https://live.metshop.top/huya/23734246?cdn=txcdn
-倚天屠龙记吴启华版,https://yylunbo.ottiptv.cc/yy/33300793
+倚天屠龙记吴启华版,https://lunbo.ottiptv.cc/yy/33300793
 新三国,https://live.metshop.top/huya/11352944?cdn=txcdn
 雍正王朝,https://live.metshop.top/huya/11342439?cdn=txcdn
 封神榜陈浩民版,https://live.metshop.top/huya/23749096?cdn=txcdn
@@ -1044,7 +1047,7 @@ CCTV4K,rtsp://10.11.43.21/PLTV/88888912/224/3221226776/475516698.smil
 黄飞鸿之一:壮志凌云,https://cdn4.yzzy-tv-cdn.com/20220617/21900_8ceba9f5/index.m3u8
 黄飞鸿之壮志凌云,http://jsmov2.a.yximgs.com/bs3/video-hls/5189554175568165120_hlsb.m3u8
 
-83射雕英雄传,https://live.ottiptv.cc/yy/1354210357
+83射雕英雄传,https://lunbo.ottiptv.cc/yy/1354210357
 英雄本色1,https://vip.ffzy-play7.com/20221115/4617_be0491ea/index.m3u8
 英雄本色2,https://vip.ffzy-play7.com/20221115/4807_eeca808f/index.m3u8
 异形寄生-起源,https://api.heimuer.app/play/3e9be3a5080c46449dbc355c9cb8baec.m3u8
@@ -1106,19 +1109,19 @@ bang派,http://kxrj.site:8690/php/hy.php?id=11336719
 使徒行者,http://kxrj.site:8690/php/hy.php?id=23734256
 扫黄先锋,http://kxrj.site:8690/php/hy.php?id=23903196
 
-鬼吹灯之精绝古城,https://live.ottiptv.cc/huya/11352871
-鬼吹灯之怒晴湘西,https://live.ottiptv.cc/huya/11602075
-鬼吹灯之龙岭迷窟,https://live.ottiptv.cc/huya/29465863
-鬼吹灯之云南虫谷,https://live.ottiptv.cc/huya/11352898
-伪装者,https://live.ottiptv.cc/yy/1354936244
+鬼吹灯之精绝古城,https://lunbo.ottiptv.cc/huya/11352871
+鬼吹灯之怒晴湘西,https://lunbo.ottiptv.cc/huya/11602075
+鬼吹灯之龙岭迷窟,https://lunbo.ottiptv.cc/huya/29465863
+鬼吹灯之云南虫谷,https://lunbo.ottiptv.cc/huya/11352898
+伪装者,https://lunbo.ottiptv.cc/yy/1354936244
 
-狂飙,https://live.ottiptv.cc/yy/1355142167
-三国演义,https://live.ottiptv.cc/huya/11602081
-西游记,https://live.ottiptv.cc/huya/26355861
+狂飙,https://lunbo.ottiptv.cc/yy/1355142167
+三国演义,https://lunbo.ottiptv.cc/huya/11602081
+西游记,https://lunbo.ottiptv.cc/huya/26355861
 
-柳舟计,https://live.ottiptv.cc/huya/23860039
-与凤行,https://live.ottiptv.cc/huya/26355866
-大秦赋,https://live.ottiptv.cc/huya/23903130
+柳舟计,https://lunbo.ottiptv.cc/huya/23860039
+与凤行,https://lunbo.ottiptv.cc/huya/26355866
+大秦赋,https://lunbo.ottiptv.cc/huya/23903130
 
 玫瑰的故事,https://live.ottiptv.cc/huya/23865142
 父母爱情,https://live.ottiptv.cc/yy/1354926650
